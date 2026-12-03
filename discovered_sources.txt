@@ -1,2 +1,2 @@
-https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml
-https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt
+https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/all.yaml
+https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt
