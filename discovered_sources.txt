@@ -1,2 +1,1 @@
-https://raw.githubusercontent.com/twj0/subseek/refs/heads/master/data/sub_github.txt
-https://raw.githubusercontent.com/twj0/subseek/refs/heads/master/data/sub_platform.txt
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml
