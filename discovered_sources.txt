@@ -1,2 +1,0 @@
-https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt
-https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml
