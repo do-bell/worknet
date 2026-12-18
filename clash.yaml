@@ -7,58 +7,30 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: LT - zhuhai.uk
-    type: vless
-    server: 45.15.179.54
-    port: 443
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    tls: true
-    servername: bdc5a0t.lt4.h1clayd.click
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-      short-id: 0b7a02ad3ef5b4e3
-  - name: US - zhuhai.uk 02
-    type: vmess
-    server: 76.9.109.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: US - zhuhai.uk 04
-    type: trojan
-    server: f01.fzvip1.com
-    port: 27260
-    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  - name: US - zhuhai.uk 05
-    type: vmess
-    server: 173.232.182.33
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: US - zhuhai.uk 06
+  - name: CA - zhuhai.uk
     type: ss
-    server: 158.173.6.9
+    server: 178.93.212.45
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: US - zhuhai.uk 07
+  - name: US - zhuhai.uk
     type: vless
-    server: 76.9.109.79
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    server: 16.216.65.71
+    port: 8314
+    uuid: b26ede7c-b82f-4ad1-8635-e09f75b42323
     flow: xtls-rprx-vision
     tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
+    servername: www.bing.com
+    client-fingerprint: chrome
     reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
+      public-key: mPzSxJ8V-0t3VFYpoqyeyEr_gFlodSVuREJfhsB5lAA
+      short-id: ee0263689c974c50
+  - name: IT - zhuhai.uk
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   - name: PL - zhuhai.uk 01
     type: vless
     server: 188.132.174.143
@@ -112,12 +84,9 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - LT - zhuhai.uk
-      - US - zhuhai.uk 02
-      - US - zhuhai.uk 04
-      - US - zhuhai.uk 05
-      - US - zhuhai.uk 06
-      - US - zhuhai.uk 07
+      - CA - zhuhai.uk
+      - US - zhuhai.uk
+      - IT - zhuhai.uk
       - PL - zhuhai.uk 01
       - NL - zhuhai.uk 03
       - NL - zhuhai.uk 04
@@ -127,12 +96,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - LT - zhuhai.uk
-      - US - zhuhai.uk 02
-      - US - zhuhai.uk 04
-      - US - zhuhai.uk 05
-      - US - zhuhai.uk 06
-      - US - zhuhai.uk 07
+      - CA - zhuhai.uk
+      - US - zhuhai.uk
+      - IT - zhuhai.uk
       - PL - zhuhai.uk 01
       - NL - zhuhai.uk 03
       - NL - zhuhai.uk 04
