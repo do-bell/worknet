@@ -7,16 +7,136 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
+  - name: LT - zhuhai.uk
+    type: vless
+    server: 45.15.179.54
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    tls: true
+    servername: bdc5a0t.lt4.h1clayd.click
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - name: US - zhuhai.uk 02
+    type: vmess
+    server: 76.9.109.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: US - zhuhai.uk 04
+    type: trojan
+    server: f01.fzvip1.com
+    port: 27260
+    password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  - name: US - zhuhai.uk 05
+    type: vmess
+    server: 173.232.182.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: US - zhuhai.uk 06
+    type: ss
+    server: 158.173.6.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: US - zhuhai.uk 07
+    type: vless
+    server: 76.9.109.79
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: PL - zhuhai.uk 01
+    type: vless
+    server: 188.132.174.143
+    port: 443
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    flow: xtls-rprx-vision
+    tls: true
+    servername: c739cet.pl6.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+      short-id: 4fe1be6dc5eb3a59
+  - name: NL - zhuhai.uk 03
+    type: vless
+    server: 79.182.72.116
+    port: 443
+    uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+    tls: true
+    servername: 4cbbbbt.nl28.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+      short-id: fa70d1e471ada5da
+  - name: NL - zhuhai.uk 04
+    type: vless
+    server: 79.182.72.116
+    port: 443
+    uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+    tls: true
+    servername: 4cbbbbt.nl28.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+      short-id: fa70d1e471ada5da
+  - name: DE - zhuhai.uk 01
+    type: vless
+    server: api2.safebridge.ir
+    port: 8443
+    uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+    tls: true
+    servername: uk.safebridge.ir
+    client-fingerprint: random
+    alpn: [http/1.1]
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: uk.safebridge.ir
 
 proxy-groups:
   - name: 手动选择
     type: select
     proxies:
+      - LT - zhuhai.uk
+      - US - zhuhai.uk 02
+      - US - zhuhai.uk 04
+      - US - zhuhai.uk 05
+      - US - zhuhai.uk 06
+      - US - zhuhai.uk 07
+      - PL - zhuhai.uk 01
+      - NL - zhuhai.uk 03
+      - NL - zhuhai.uk 04
+      - DE - zhuhai.uk 01
   - name: 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
+      - LT - zhuhai.uk
+      - US - zhuhai.uk 02
+      - US - zhuhai.uk 04
+      - US - zhuhai.uk 05
+      - US - zhuhai.uk 06
+      - US - zhuhai.uk 07
+      - PL - zhuhai.uk 01
+      - NL - zhuhai.uk 03
+      - NL - zhuhai.uk 04
+      - DE - zhuhai.uk 01
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
