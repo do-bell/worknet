@@ -56,6 +56,9 @@ def main():
         return
 
     unique = sorted(set(found))
+    if not unique:
+        print("Found: 0 candidate subscription URLs, keeping old candidates")
+        return
     with open("discovered_sources.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(unique))
     print(f"Found: {len(unique)} candidate subscription URLs")

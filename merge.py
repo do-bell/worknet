@@ -166,6 +166,13 @@ def main():
     print(f"Before TCP test: {len(nodes)} nodes")
     nodes = tcp_filter(nodes)
 
+    if not nodes:
+        # Never overwrite a working subscription with an empty one:
+        # a dead source must not wipe out the last good node list.
+        raise SystemExit(
+            "No nodes fetched; keeping existing nodes.txt/sub untouched."
+        )
+
     with open("nodes.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(nodes))
     with open("sub", "w", encoding="utf-8") as f:

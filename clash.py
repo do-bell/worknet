@@ -263,6 +263,11 @@ def main():
     with open("nodes.txt", encoding="utf-8") as f:
         lines = f.read().splitlines()
     proxies, skipped, unsupported = convert(lines)
+    if not proxies:
+        # Never overwrite a working config with an empty one.
+        raise SystemExit(
+            "No proxies converted; keeping existing clash.yaml untouched."
+        )
     out = [
         "mixed-port: 7890",
         "allow-lan: false",
