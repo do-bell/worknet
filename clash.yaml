@@ -7,497 +7,158 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: "🇦🇹 奥地利 | AUT"
-    type: vmess
-    server: 82.110.60.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇦🇹 奥地利 | AUT-2"
-    type: vmess
-    server: 82.110.60.60
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇧🇪 比利时 | BEL"
-    type: vless
-    server: 82.152.192.78
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇧🇪 比利时 | BEL-2"
-    type: vmess
-    server: 147.90.31.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇧🇪 比利时 | BEL-3"
-    type: vmess
-    server: 188.191.111.56
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇧🇪 比利时 | BEL-4"
-    type: vless
-    server: 82.152.192.20
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇧🇪 比利时 | BEL-5"
-    type: vmess
-    server: 82.152.192.249
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇨🇦 加拿大 | CAN"
-    type: vmess
-    server: 178.93.212.204
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇨🇦 加拿大 | CAN-2"
-    type: vmess
-    server: 178.93.212.231
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇨🇦 加拿大 | CAN-3"
-    type: vless
-    server: 178.93.212.16
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇨🇭 瑞士 | CHE"
+  - name: 🇯🇵 日本 01
     type: ss
-    server: 186.190.215.25
+    server: 8.209.245.25
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇯🇵 日本 02
+    type: ss
+    server: 8.216.9.217
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇸🇬 新加坡 01
+    type: ss
+    server: 149.88.107.47
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU"
+  - name: 🇯🇵 日本 03
     type: ss
-    server: 64.204.147.99
+    server: 8.216.18.189
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇸🇬 新加坡 02
+    type: ss
+    server: 149.88.107.74
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-2"
+  - name: 🇹🇼 台湾 01
     type: ss
-    server: 64.204.147.117
+    server: 136.176.200.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-3"
+  - name: 🇯🇵 日本 04
     type: ss
-    server: 82.153.62.9
+    server: 8.216.6.19
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇯🇵 日本 05
+    type: ss
+    server: 8.216.14.14
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇯🇵 日本 06
+    type: ss
+    server: 8.216.16.102
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇺🇸 美国 01
+    type: ss
+    server: 176.126.192.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-4"
+  - name: 🇺🇸 美国 02
     type: ss
-    server: 82.153.62.117
+    server: 31.59.70.9
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-5"
-    type: vmess
-    server: 82.153.62.87
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇩🇪 德国 | DEU-6"
-    type: vmess
-    server: 64.204.147.132
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇩🇪 德国 | DEU-7"
+  - name: 🇻🇳 越南 01
     type: vless
-    server: 57.129.76.128
-    port: 8443
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: adfstat.yandex.ru
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇩🇪 德国 | DEU-8"
-    type: vless
-    server: 151.242.31.106
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇩🇪 德国 | DEU-9"
+    server: 150.95.109.109
+    port: 2086
+    uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  - name: 🇧🇩 孟加拉 01
     type: ss
-    server: 82.153.62.81
+    server: 155.117.215.9
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-10"
-    type: ss
-    server: 151.242.31.135
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-11"
-    type: ss
-    server: 82.153.62.72
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-12"
-    type: vless
-    server: 164.5.225.144
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
-  - name: "🇩🇪 德国 | DEU-13"
-    type: ss
-    server: 151.242.31.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇩🇪 德国 | DEU-14"
-    type: vless
-    server: 82.153.62.134
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇩🇪 德国 | DEU-15"
-    type: vmess
-    server: 64.204.147.215
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇩🇪 德国 | DEU-16"
-    type: vmess
-    server: 64.204.147.87
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇩🇪 德国 | DEU-17"
-    type: vmess
-    server: 151.242.31.150
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇩🇪 德国 | DEU-18"
-    type: vmess
-    server: 64.204.147.143
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇪🇸 西班牙 | ESP"
-    type: vmess
-    server: 151.247.78.71
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇪🇸 西班牙 | ESP-2"
-    type: vmess
-    server: 93.177.115.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇪🇸 西班牙 | ESP-3"
-    type: vless
-    server: 93.177.115.97
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇪🇸 西班牙 | ESP-4"
-    type: ss
-    server: 93.177.115.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇪🇸 西班牙 | ESP-5"
-    type: vmess
-    server: 93.177.115.33
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇫🇷 法国 | FRA"
-    type: vmess
-    server: 87.85.245.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇬🇧 英国 | GBR"
-    type: vmess
-    server: 176.126.194.44
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇬🇧 英国 | GBR-2"
-    type: vless
-    server: 185.122.130.25
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇬🇧 英国 | GBR-3"
-    type: vless
-    server: 185.122.130.16
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇭🇰 香港 | HKG"
-    type: vmess
-    server: 151.247.78.78
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇭🇺 匈牙利 | HUN"
-    type: vmess
-    server: 87.229.35.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇮🇹 意大利 | ITA"
-    type: vless
-    server: 185.164.175.70
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇮🇹 意大利 | ITA-2"
-    type: vmess
-    server: 202.50.253.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇮🇹 意大利 | ITA-3"
-    type: ss
-    server: 202.50.253.128
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 意大利 | ITA-4"
-    type: ss
-    server: 202.50.253.54
-    port: 2999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇳🇱 荷兰 | NLD"
-    type: vmess
-    server: 95.155.131.159
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇳🇱 荷兰 | NLD-2"
-    type: vless
-    server: 5d0319t.nl7.h1clayd.click
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    tls: true
-    servername: 5d0319t.nl7.h1clayd.click
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: 361d0dd59c70516f
-  - name: "🇳🇱 荷兰 | NLD-3"
-    type: vless
-    server: 104.16.62.25
-    port: 2095
-    uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: xn--alspeedtest.net.onlinewebsite24.ir
-  - name: "🇵🇱 波兰 | POL"
-    type: vless
-    server: pl1.efv.me
-    port: 443
-    uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-    tls: true
-    servername: pl1.efv.me
-    client-fingerprint: chrome
-  - name: "🇷🇸 塞尔维亚 | SRB"
-    type: vless
-    server: 87.86.210.16
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇸🇪 瑞典 | SWE"
-    type: vless
-    server: 151.247.88.70
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇸🇪 瑞典 | SWE-2"
-    type: vmess
-    server: 151.247.88.26
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇺🇸 美国 | USA"
-    type: vmess
-    server: 40.27.216.69
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇺🇸 美国 | USA-2"
-    type: vmess
-    server: 173.232.182.105
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇺🇸 美国 | USA-3"
-    type: ss
-    server: 62.169.132.9
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸 美国 | USA-4"
-    type: vless
-    server: 82.153.62.161
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "🇺🇸 美国 | USA-5"
+  - name: 🇺🇸 美国 03
     type: ss
     server: 76.9.109.45
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸 美国 | USA-6"
-    type: vmess
-    server: 173.232.182.116
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-  - name: "🇺🇸 美国 | USA-7"
+  - name: 🇺🇸 美国 04
+    type: ss
+    server: 67.220.73.211
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 05
+    type: ss
+    server: 76.9.109.63
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 06
+    type: ss
+    server: 40.27.216.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 07
+    type: ss
+    server: 140.150.199.42
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 08
+    type: ss
+    server: 40.27.216.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 09
+    type: ss
+    server: 23.175.145.172
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 10
+    type: ss
+    server: 66.163.125.167
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 11
+    type: ss
+    server: 216.106.182.111
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 12
+    type: ss
+    server: 169.197.141.8
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 13
+    type: ss
+    server: 31.56.102.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 14
+    type: ss
+    server: 172.111.38.237
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇳 印度 01
     type: vless
-    server: 68.67.199.34
+    server: 155.117.141.16
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
@@ -507,13 +168,608 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-  - name: "🇺🇸 美国 | USA-8"
+  - name: 🇺🇸 美国 15
     type: ss
-    server: 158.173.6.9
+    server: 76.9.109.54
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸 美国 | USA-9"
+  - name: 🇺🇸 美国 16
+    type: ss
+    server: 173.232.182.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 01
+    type: ss
+    server: 178.93.212.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇹🇼 台湾 02
+    type: trojan
+    server: zhilegelian444.bpca2026.top
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  - name: 🇩🇪 德国 01
+    type: ss
+    server: 151.242.31.135
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇯🇵 日本 07
+    type: trojan
+    server: logical-kodiak.otter826.click
+    port: 443
+    password: UX82473651
+  - name: 🇨🇦 加拿大 02
+    type: ss
+    server: 178.93.212.216
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇩🇪 德国 02
+    type: ss
+    server: 64.204.147.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 01
+    type: ss
+    server: 66.163.117.245
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: n87cM0Lv7Y3T
+  - name: 🇨🇭 瑞士 01
+    type: ss
+    server: 186.190.215.25
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇯🇵 日本 08
+    type: ss
+    server: 8.216.9.42
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇬🇧 英国 02
+    type: ss
+    server: 172.99.190.64
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇭 瑞士 02
+    type: ss
+    server: 23.166.88.65
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇳🇱 荷兰 01
+    type: ss
+    server: 82.38.31.213
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: 🇩🇪 德国 03
+    type: ss
+    server: 64.204.147.225
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 03
+    type: ss
+    server: 82.153.62.108
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇫🇷 法国 01
+    type: ss
+    server: 178.92.58.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇹 意大利 01
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇦🇹 奥地利 01
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    cipher: chacha20-ietf-poly1305
+    password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  - name: 🇬🇧 英国 04
+    type: ss
+    server: 142.202.51.22
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇦 乌克兰 01
+    type: ss
+    server: 188.191.111.49
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇹 意大利 02
+    type: ss
+    server: 57.131.27.21
+    port: 8388
+    cipher: aes-256-gcm
+    password: "itzvpn@321"
+  - name: 🇳🇱 荷兰 02
+    type: ss
+    server: 89.222.112.197
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 03
+    type: ss
+    server: 178.93.212.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇹 意大利 03
+    type: ss
+    server: 185.164.175.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇹 意大利 04
+    type: ss
+    server: 202.50.253.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧 英国 | GBR 3"
+    type: vmess
+    server: 176.126.194.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇪🇸 西班牙 01
+    type: ss
+    server: 93.177.115.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇹 意大利 05
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 06
+    type: ss
+    server: 158.173.134.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 04
+    type: ss
+    server: 51.222.12.127
+    port: 445
+    cipher: aes-256-gcm
+    password: zDNVedRFPQexG9v
+  - name: 🇺🇸 美国 17
+    type: ss
+    server: 79.110.53.42
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇯🇵 日本 09
+    type: ss
+    server: 8.216.15.30
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+  - name: 🇪🇸 西班牙 02
+    type: ss
+    server: 93.177.115.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇸🇪 瑞典 01
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 05
+    type: ss
+    server: 178.93.212.144
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 18
+    type: ss
+    server: 139.64.164.118
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 07
+    type: ss
+    server: 82.153.233.63
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 19
+    type: vmess
+    server: 173.232.182.132
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 20
+    type: vless
+    server: 173.249.164.43
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇺🇸 美国 21
+    type: vmess
+    server: 76.9.109.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇯🇵 日本 10
+    type: trojan
+    server: 94.177.131.173
+    port: 443
+    password: UX82473651
+  - name: 🇺🇸 美国 22
+    type: ss
+    server: 76.9.109.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 23
+    type: vmess
+    server: 40.27.216.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 24
+    type: vless
+    server: 176.126.194.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇯🇵 日本 11
+    type: vless
+    server: 82.47.148.34
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇨🇦 加拿大 06
+    type: vmess
+    server: 178.93.212.168
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 25
+    type: vless
+    server: 45.43.192.61
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇺🇸 美国 26
+    type: ss
+    server: 176.116.34.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 27
+    type: vless
+    server: 176.126.194.34
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇨🇭 瑞士 03
+    type: ss
+    server: 186.190.215.177
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 07
+    type: vmess
+    server: 178.93.212.177
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇦 乌克兰 02
+    type: ss
+    server: 178.94.237.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 28
+    type: vmess
+    server: 176.126.194.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇩🇪 德国 04
+    type: ss
+    server: 64.204.147.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 29
+    type: ss
+    server: 23.175.145.150
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇫🇷 法国 02
+    type: ss
+    server: 167.17.64.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 08
+    type: ss
+    server: 149.7.16.66
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇳🇱 荷兰 03
+    type: ss
+    server: 82.38.31.162
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+  - name: 🇺🇸 美国 30
+    type: ss
+    server: 172.111.38.151
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇩🇪 德国 05
+    type: ss
+    server: 64.204.147.252
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 31
+    type: vmess
+    server: 173.232.182.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇨🇦 加拿大 08
+    type: vmess
+    server: 178.93.212.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇪🇸 西班牙 03
+    type: ss
+    server: 108.181.121.170
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: qItG8SueYQcP
+  - name: 🇨🇭 瑞士 04
+    type: ss
+    server: 82.153.233.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 32
+    type: ss
+    server: 45.86.50.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇸🇪 瑞典 02
+    type: ss
+    server: 45.159.13.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇳 印度 02
+    type: vless
+    server: 13.140.56.100
+    port: 14430
+    uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+    network: ws
+    ws-opts:
+      path: /vless
+      headers:
+        Host: 13.140.56.100
+  - name: 🇺🇸 美国 33
+    type: vmess
+    server: 173.232.182.123
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 34
+    type: ss
+    server: 45.86.50.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 35
+    type: vmess
+    server: 173.232.182.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 36
+    type: vless
+    server: 45.43.206.124
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: "🇺🇸 美国 | USA 2"
+    type: vmess
+    server: 68.67.199.197
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇨🇦 加拿大 09
+    type: ss
+    server: 178.93.212.225
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 38
+    type: vless
+    server: 176.116.32.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇺🇸 美国 39
+    type: ss
+    server: 40.27.216.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇲🇽 墨西哥 | MEX"
+    type: vmess
+    server: 151.242.20.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 40
+    type: vless
+    server: 68.67.199.70
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇺🇸 美国 41
+    type: vmess
+    server: 173.232.182.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇬🇧 英国 09
+    type: ss
+    server: 82.153.62.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 10
+    type: ss
+    server: 178.93.212.162
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 42
+    type: vless
+    server: 68.67.199.124
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇫🇮 芬兰 01
+    type: ss
+    server: 107.149.35.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 43
+    type: ss
+    server: 40.27.216.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 44
     type: vless
     server: 40.27.216.25
     port: 52014
@@ -525,30 +781,399 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-  - name: "🇺🇸 美国 | USA-10"
+  - name: 🇨🇭 瑞士 05
+    type: ss
+    server: 186.190.215.171
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇫🇷 法国 03
+    type: ss
+    server: 38.109.228.110
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 45
+    type: vless
+    server: 173.232.201.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇨🇦 加拿大 11
+    type: ss
+    server: 178.93.212.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇩🇪 德国 06
+    type: ss
+    server: 64.204.147.108
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 12
+    type: ss
+    server: 178.93.212.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 46
+    type: vless
+    server: 68.67.199.205
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇺🇸 美国 47
+    type: ss
+    server: 40.27.216.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 48
     type: vmess
-    server: 68.67.199.53
+    server: 173.232.182.26
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
-  - name: "🇺🇸 美国 | USA-11"
+    servername: xmfhlpy.com
+  - name: 🇲🇽 墨西哥 02
+    type: ss
+    server: 151.242.20.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 49
+    type: vless
+    server: 45.43.206.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇬🇧 英国 10
+    type: ss
+    server: 38.114.120.191
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 11
+    type: ss
+    server: 172.99.190.13
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇳🇱 荷兰 04
+    type: ss
+    server: 217.217.212.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇱🇹 立陶宛 01
+    type: vless
+    server: 87.86.208.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇳🇱 荷兰 05
+    type: vless
+    server: 217.217.212.34
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇺🇸 美国 50
     type: vmess
-    server: 68.67.199.161
+    server: 173.232.182.116
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
-  - name: "🇺🇸 美国 | USA-12"
+    servername: xmfhlpy.com
+  - name: 🇪🇸 西班牙 04
+    type: ss
+    server: 93.177.115.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 51
     type: vmess
-    server: 173.232.182.159
+    server: 173.232.182.51
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
+  - name: 🇪🇸 西班牙 05
+    type: ss
+    server: 93.177.115.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 13
+    type: vmess
+    server: 178.93.212.123
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇬🇧 英国 12
+    type: vless
+    server: 87.85.245.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇺🇸 美国 52
+    type: vless
+    server: 40.27.216.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇨🇦 加拿大 14
+    type: vmess
+    server: 178.93.212.170
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 53
+    type: ss
+    server: 176.126.194.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 13
+    type: vless
+    server: 82.153.62.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇨🇦 加拿大 15
+    type: vmess
+    server: 178.93.212.195
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇫🇮 芬兰 02
+    type: ss
+    server: 213.176.92.148
+    port: 40647
+    cipher: aes-256-gcm
+    password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  - name: 🇨🇦 加拿大 16
+    type: vmess
+    server: 178.93.212.150
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 54
+    type: vmess
+    server: 176.126.194.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 55
+    type: ss
+    server: 172.111.38.129
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇸🇬 新加坡 03
+    type: vmess
+    server: 158.173.142.208
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇩🇪 德国 07
+    type: ss
+    server: 158.173.140.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 56
+    type: vmess
+    server: 76.9.109.78
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇦 乌克兰 03
+    type: ss
+    server: 188.191.111.19
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇵🇹 葡萄牙 01
+    type: ss
+    server: 185.231.233.146
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 57
+    type: vless
+    server: 176.126.194.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇨🇦 加拿大 17
+    type: vmess
+    server: 178.93.212.98
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇮🇹 意大利 06
+    type: ss
+    server: 202.50.253.119
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇬🇧 英国 14
+    type: ss
+    server: 185.122.130.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇩🇪 德国 08
+    type: ss
+    server: 151.242.31.144
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 58
+    type: vless
+    server: 68.67.199.43
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 🇬🇧 英国 15
+    type: ss
+    server: 82.153.62.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇹 意大利 07
+    type: ss
+    server: 202.50.253.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇮🇹 意大利 08
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇭 瑞士 06
+    type: ss
+    server: 23.166.88.147
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇫🇷 法国 | FRA"
+    type: vmess
+    server: 167.17.64.238
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇺🇸 美国 59
+    type: vmess
+    server: 76.9.109.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 🇯🇵 日本 12
+    type: ss
+    server: 8.216.9.151
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
   - name: "@ffqidfx 🇫🇷法国 01"
     type: vless
     server: 213.152.180.55
@@ -906,69 +1531,166 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - "🇦🇹 奥地利 | AUT"
-      - "🇦🇹 奥地利 | AUT-2"
-      - "🇧🇪 比利时 | BEL"
-      - "🇧🇪 比利时 | BEL-2"
-      - "🇧🇪 比利时 | BEL-3"
-      - "🇧🇪 比利时 | BEL-4"
-      - "🇧🇪 比利时 | BEL-5"
-      - "🇨🇦 加拿大 | CAN"
-      - "🇨🇦 加拿大 | CAN-2"
-      - "🇨🇦 加拿大 | CAN-3"
-      - "🇨🇭 瑞士 | CHE"
-      - "🇩🇪 德国 | DEU"
-      - "🇩🇪 德国 | DEU-2"
-      - "🇩🇪 德国 | DEU-3"
-      - "🇩🇪 德国 | DEU-4"
-      - "🇩🇪 德国 | DEU-5"
-      - "🇩🇪 德国 | DEU-6"
-      - "🇩🇪 德国 | DEU-7"
-      - "🇩🇪 德国 | DEU-8"
-      - "🇩🇪 德国 | DEU-9"
-      - "🇩🇪 德国 | DEU-10"
-      - "🇩🇪 德国 | DEU-11"
-      - "🇩🇪 德国 | DEU-12"
-      - "🇩🇪 德国 | DEU-13"
-      - "🇩🇪 德国 | DEU-14"
-      - "🇩🇪 德国 | DEU-15"
-      - "🇩🇪 德国 | DEU-16"
-      - "🇩🇪 德国 | DEU-17"
-      - "🇩🇪 德国 | DEU-18"
-      - "🇪🇸 西班牙 | ESP"
-      - "🇪🇸 西班牙 | ESP-2"
-      - "🇪🇸 西班牙 | ESP-3"
-      - "🇪🇸 西班牙 | ESP-4"
-      - "🇪🇸 西班牙 | ESP-5"
+      - 🇯🇵 日本 01
+      - 🇯🇵 日本 02
+      - 🇸🇬 新加坡 01
+      - 🇯🇵 日本 03
+      - 🇸🇬 新加坡 02
+      - 🇹🇼 台湾 01
+      - 🇯🇵 日本 04
+      - 🇯🇵 日本 05
+      - 🇯🇵 日本 06
+      - 🇺🇸 美国 01
+      - 🇺🇸 美国 02
+      - 🇻🇳 越南 01
+      - 🇧🇩 孟加拉 01
+      - 🇺🇸 美国 03
+      - 🇺🇸 美国 04
+      - 🇺🇸 美国 05
+      - 🇺🇸 美国 06
+      - 🇺🇸 美国 07
+      - 🇺🇸 美国 08
+      - 🇺🇸 美国 09
+      - 🇺🇸 美国 10
+      - 🇺🇸 美国 11
+      - 🇺🇸 美国 12
+      - 🇺🇸 美国 13
+      - 🇺🇸 美国 14
+      - 🇮🇳 印度 01
+      - 🇺🇸 美国 15
+      - 🇺🇸 美国 16
+      - 🇨🇦 加拿大 01
+      - 🇹🇼 台湾 02
+      - 🇩🇪 德国 01
+      - 🇯🇵 日本 07
+      - 🇨🇦 加拿大 02
+      - 🇩🇪 德国 02
+      - 🇬🇧 英国 01
+      - 🇨🇭 瑞士 01
+      - 🇯🇵 日本 08
+      - 🇬🇧 英国 02
+      - 🇨🇭 瑞士 02
+      - 🇳🇱 荷兰 01
+      - 🇩🇪 德国 03
+      - 🇬🇧 英国 03
+      - 🇫🇷 法国 01
+      - 🇮🇹 意大利 01
+      - 🇦🇹 奥地利 01
+      - 🇬🇧 英国 04
+      - 🇺🇦 乌克兰 01
+      - 🇮🇹 意大利 02
+      - 🇳🇱 荷兰 02
+      - 🇨🇦 加拿大 03
+      - 🇮🇹 意大利 03
+      - 🇮🇹 意大利 04
+      - "🇬🇧 英国 | GBR 3"
+      - 🇪🇸 西班牙 01
+      - 🇮🇹 意大利 05
+      - 🇬🇧 英国 06
+      - 🇨🇦 加拿大 04
+      - 🇺🇸 美国 17
+      - 🇯🇵 日本 09
+      - 🇪🇸 西班牙 02
+      - 🇸🇪 瑞典 01
+      - 🇨🇦 加拿大 05
+      - 🇺🇸 美国 18
+      - 🇬🇧 英国 07
+      - 🇺🇸 美国 19
+      - 🇺🇸 美国 20
+      - 🇺🇸 美国 21
+      - 🇯🇵 日本 10
+      - 🇺🇸 美国 22
+      - 🇺🇸 美国 23
+      - 🇺🇸 美国 24
+      - 🇯🇵 日本 11
+      - 🇨🇦 加拿大 06
+      - 🇺🇸 美国 25
+      - 🇺🇸 美国 26
+      - 🇺🇸 美国 27
+      - 🇨🇭 瑞士 03
+      - 🇨🇦 加拿大 07
+      - 🇺🇦 乌克兰 02
+      - 🇺🇸 美国 28
+      - 🇩🇪 德国 04
+      - 🇺🇸 美国 29
+      - 🇫🇷 法国 02
+      - 🇬🇧 英国 08
+      - 🇳🇱 荷兰 03
+      - 🇺🇸 美国 30
+      - 🇩🇪 德国 05
+      - 🇺🇸 美国 31
+      - 🇨🇦 加拿大 08
+      - 🇪🇸 西班牙 03
+      - 🇨🇭 瑞士 04
+      - 🇺🇸 美国 32
+      - 🇸🇪 瑞典 02
+      - 🇮🇳 印度 02
+      - 🇺🇸 美国 33
+      - 🇺🇸 美国 34
+      - 🇺🇸 美国 35
+      - 🇺🇸 美国 36
+      - "🇺🇸 美国 | USA 2"
+      - 🇨🇦 加拿大 09
+      - 🇺🇸 美国 38
+      - 🇺🇸 美国 39
+      - "🇲🇽 墨西哥 | MEX"
+      - 🇺🇸 美国 40
+      - 🇺🇸 美国 41
+      - 🇬🇧 英国 09
+      - 🇨🇦 加拿大 10
+      - 🇺🇸 美国 42
+      - 🇫🇮 芬兰 01
+      - 🇺🇸 美国 43
+      - 🇺🇸 美国 44
+      - 🇨🇭 瑞士 05
+      - 🇫🇷 法国 03
+      - 🇺🇸 美国 45
+      - 🇨🇦 加拿大 11
+      - 🇩🇪 德国 06
+      - 🇨🇦 加拿大 12
+      - 🇺🇸 美国 46
+      - 🇺🇸 美国 47
+      - 🇺🇸 美国 48
+      - 🇲🇽 墨西哥 02
+      - 🇺🇸 美国 49
+      - 🇬🇧 英国 10
+      - 🇬🇧 英国 11
+      - 🇳🇱 荷兰 04
+      - 🇱🇹 立陶宛 01
+      - 🇳🇱 荷兰 05
+      - 🇺🇸 美国 50
+      - 🇪🇸 西班牙 04
+      - 🇺🇸 美国 51
+      - 🇪🇸 西班牙 05
+      - 🇨🇦 加拿大 13
+      - 🇬🇧 英国 12
+      - 🇺🇸 美国 52
+      - 🇨🇦 加拿大 14
+      - 🇺🇸 美国 53
+      - 🇬🇧 英国 13
+      - 🇨🇦 加拿大 15
+      - 🇫🇮 芬兰 02
+      - 🇨🇦 加拿大 16
+      - 🇺🇸 美国 54
+      - 🇺🇸 美国 55
+      - 🇸🇬 新加坡 03
+      - 🇩🇪 德国 07
+      - 🇺🇸 美国 56
+      - 🇺🇦 乌克兰 03
+      - 🇵🇹 葡萄牙 01
+      - 🇺🇸 美国 57
+      - 🇨🇦 加拿大 17
+      - 🇮🇹 意大利 06
+      - 🇬🇧 英国 14
+      - 🇩🇪 德国 08
+      - 🇺🇸 美国 58
+      - 🇬🇧 英国 15
+      - 🇮🇹 意大利 07
+      - 🇮🇹 意大利 08
+      - 🇨🇭 瑞士 06
       - "🇫🇷 法国 | FRA"
-      - "🇬🇧 英国 | GBR"
-      - "🇬🇧 英国 | GBR-2"
-      - "🇬🇧 英国 | GBR-3"
-      - "🇭🇰 香港 | HKG"
-      - "🇭🇺 匈牙利 | HUN"
-      - "🇮🇹 意大利 | ITA"
-      - "🇮🇹 意大利 | ITA-2"
-      - "🇮🇹 意大利 | ITA-3"
-      - "🇮🇹 意大利 | ITA-4"
-      - "🇳🇱 荷兰 | NLD"
-      - "🇳🇱 荷兰 | NLD-2"
-      - "🇳🇱 荷兰 | NLD-3"
-      - "🇵🇱 波兰 | POL"
-      - "🇷🇸 塞尔维亚 | SRB"
-      - "🇸🇪 瑞典 | SWE"
-      - "🇸🇪 瑞典 | SWE-2"
-      - "🇺🇸 美国 | USA"
-      - "🇺🇸 美国 | USA-2"
-      - "🇺🇸 美国 | USA-3"
-      - "🇺🇸 美国 | USA-4"
-      - "🇺🇸 美国 | USA-5"
-      - "🇺🇸 美国 | USA-6"
-      - "🇺🇸 美国 | USA-7"
-      - "🇺🇸 美国 | USA-8"
-      - "🇺🇸 美国 | USA-9"
-      - "🇺🇸 美国 | USA-10"
-      - "🇺🇸 美国 | USA-11"
-      - "🇺🇸 美国 | USA-12"
+      - 🇺🇸 美国 59
+      - 🇯🇵 日本 12
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
@@ -997,69 +1719,166 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "🇦🇹 奥地利 | AUT"
-      - "🇦🇹 奥地利 | AUT-2"
-      - "🇧🇪 比利时 | BEL"
-      - "🇧🇪 比利时 | BEL-2"
-      - "🇧🇪 比利时 | BEL-3"
-      - "🇧🇪 比利时 | BEL-4"
-      - "🇧🇪 比利时 | BEL-5"
-      - "🇨🇦 加拿大 | CAN"
-      - "🇨🇦 加拿大 | CAN-2"
-      - "🇨🇦 加拿大 | CAN-3"
-      - "🇨🇭 瑞士 | CHE"
-      - "🇩🇪 德国 | DEU"
-      - "🇩🇪 德国 | DEU-2"
-      - "🇩🇪 德国 | DEU-3"
-      - "🇩🇪 德国 | DEU-4"
-      - "🇩🇪 德国 | DEU-5"
-      - "🇩🇪 德国 | DEU-6"
-      - "🇩🇪 德国 | DEU-7"
-      - "🇩🇪 德国 | DEU-8"
-      - "🇩🇪 德国 | DEU-9"
-      - "🇩🇪 德国 | DEU-10"
-      - "🇩🇪 德国 | DEU-11"
-      - "🇩🇪 德国 | DEU-12"
-      - "🇩🇪 德国 | DEU-13"
-      - "🇩🇪 德国 | DEU-14"
-      - "🇩🇪 德国 | DEU-15"
-      - "🇩🇪 德国 | DEU-16"
-      - "🇩🇪 德国 | DEU-17"
-      - "🇩🇪 德国 | DEU-18"
-      - "🇪🇸 西班牙 | ESP"
-      - "🇪🇸 西班牙 | ESP-2"
-      - "🇪🇸 西班牙 | ESP-3"
-      - "🇪🇸 西班牙 | ESP-4"
-      - "🇪🇸 西班牙 | ESP-5"
+      - 🇯🇵 日本 01
+      - 🇯🇵 日本 02
+      - 🇸🇬 新加坡 01
+      - 🇯🇵 日本 03
+      - 🇸🇬 新加坡 02
+      - 🇹🇼 台湾 01
+      - 🇯🇵 日本 04
+      - 🇯🇵 日本 05
+      - 🇯🇵 日本 06
+      - 🇺🇸 美国 01
+      - 🇺🇸 美国 02
+      - 🇻🇳 越南 01
+      - 🇧🇩 孟加拉 01
+      - 🇺🇸 美国 03
+      - 🇺🇸 美国 04
+      - 🇺🇸 美国 05
+      - 🇺🇸 美国 06
+      - 🇺🇸 美国 07
+      - 🇺🇸 美国 08
+      - 🇺🇸 美国 09
+      - 🇺🇸 美国 10
+      - 🇺🇸 美国 11
+      - 🇺🇸 美国 12
+      - 🇺🇸 美国 13
+      - 🇺🇸 美国 14
+      - 🇮🇳 印度 01
+      - 🇺🇸 美国 15
+      - 🇺🇸 美国 16
+      - 🇨🇦 加拿大 01
+      - 🇹🇼 台湾 02
+      - 🇩🇪 德国 01
+      - 🇯🇵 日本 07
+      - 🇨🇦 加拿大 02
+      - 🇩🇪 德国 02
+      - 🇬🇧 英国 01
+      - 🇨🇭 瑞士 01
+      - 🇯🇵 日本 08
+      - 🇬🇧 英国 02
+      - 🇨🇭 瑞士 02
+      - 🇳🇱 荷兰 01
+      - 🇩🇪 德国 03
+      - 🇬🇧 英国 03
+      - 🇫🇷 法国 01
+      - 🇮🇹 意大利 01
+      - 🇦🇹 奥地利 01
+      - 🇬🇧 英国 04
+      - 🇺🇦 乌克兰 01
+      - 🇮🇹 意大利 02
+      - 🇳🇱 荷兰 02
+      - 🇨🇦 加拿大 03
+      - 🇮🇹 意大利 03
+      - 🇮🇹 意大利 04
+      - "🇬🇧 英国 | GBR 3"
+      - 🇪🇸 西班牙 01
+      - 🇮🇹 意大利 05
+      - 🇬🇧 英国 06
+      - 🇨🇦 加拿大 04
+      - 🇺🇸 美国 17
+      - 🇯🇵 日本 09
+      - 🇪🇸 西班牙 02
+      - 🇸🇪 瑞典 01
+      - 🇨🇦 加拿大 05
+      - 🇺🇸 美国 18
+      - 🇬🇧 英国 07
+      - 🇺🇸 美国 19
+      - 🇺🇸 美国 20
+      - 🇺🇸 美国 21
+      - 🇯🇵 日本 10
+      - 🇺🇸 美国 22
+      - 🇺🇸 美国 23
+      - 🇺🇸 美国 24
+      - 🇯🇵 日本 11
+      - 🇨🇦 加拿大 06
+      - 🇺🇸 美国 25
+      - 🇺🇸 美国 26
+      - 🇺🇸 美国 27
+      - 🇨🇭 瑞士 03
+      - 🇨🇦 加拿大 07
+      - 🇺🇦 乌克兰 02
+      - 🇺🇸 美国 28
+      - 🇩🇪 德国 04
+      - 🇺🇸 美国 29
+      - 🇫🇷 法国 02
+      - 🇬🇧 英国 08
+      - 🇳🇱 荷兰 03
+      - 🇺🇸 美国 30
+      - 🇩🇪 德国 05
+      - 🇺🇸 美国 31
+      - 🇨🇦 加拿大 08
+      - 🇪🇸 西班牙 03
+      - 🇨🇭 瑞士 04
+      - 🇺🇸 美国 32
+      - 🇸🇪 瑞典 02
+      - 🇮🇳 印度 02
+      - 🇺🇸 美国 33
+      - 🇺🇸 美国 34
+      - 🇺🇸 美国 35
+      - 🇺🇸 美国 36
+      - "🇺🇸 美国 | USA 2"
+      - 🇨🇦 加拿大 09
+      - 🇺🇸 美国 38
+      - 🇺🇸 美国 39
+      - "🇲🇽 墨西哥 | MEX"
+      - 🇺🇸 美国 40
+      - 🇺🇸 美国 41
+      - 🇬🇧 英国 09
+      - 🇨🇦 加拿大 10
+      - 🇺🇸 美国 42
+      - 🇫🇮 芬兰 01
+      - 🇺🇸 美国 43
+      - 🇺🇸 美国 44
+      - 🇨🇭 瑞士 05
+      - 🇫🇷 法国 03
+      - 🇺🇸 美国 45
+      - 🇨🇦 加拿大 11
+      - 🇩🇪 德国 06
+      - 🇨🇦 加拿大 12
+      - 🇺🇸 美国 46
+      - 🇺🇸 美国 47
+      - 🇺🇸 美国 48
+      - 🇲🇽 墨西哥 02
+      - 🇺🇸 美国 49
+      - 🇬🇧 英国 10
+      - 🇬🇧 英国 11
+      - 🇳🇱 荷兰 04
+      - 🇱🇹 立陶宛 01
+      - 🇳🇱 荷兰 05
+      - 🇺🇸 美国 50
+      - 🇪🇸 西班牙 04
+      - 🇺🇸 美国 51
+      - 🇪🇸 西班牙 05
+      - 🇨🇦 加拿大 13
+      - 🇬🇧 英国 12
+      - 🇺🇸 美国 52
+      - 🇨🇦 加拿大 14
+      - 🇺🇸 美国 53
+      - 🇬🇧 英国 13
+      - 🇨🇦 加拿大 15
+      - 🇫🇮 芬兰 02
+      - 🇨🇦 加拿大 16
+      - 🇺🇸 美国 54
+      - 🇺🇸 美国 55
+      - 🇸🇬 新加坡 03
+      - 🇩🇪 德国 07
+      - 🇺🇸 美国 56
+      - 🇺🇦 乌克兰 03
+      - 🇵🇹 葡萄牙 01
+      - 🇺🇸 美国 57
+      - 🇨🇦 加拿大 17
+      - 🇮🇹 意大利 06
+      - 🇬🇧 英国 14
+      - 🇩🇪 德国 08
+      - 🇺🇸 美国 58
+      - 🇬🇧 英国 15
+      - 🇮🇹 意大利 07
+      - 🇮🇹 意大利 08
+      - 🇨🇭 瑞士 06
       - "🇫🇷 法国 | FRA"
-      - "🇬🇧 英国 | GBR"
-      - "🇬🇧 英国 | GBR-2"
-      - "🇬🇧 英国 | GBR-3"
-      - "🇭🇰 香港 | HKG"
-      - "🇭🇺 匈牙利 | HUN"
-      - "🇮🇹 意大利 | ITA"
-      - "🇮🇹 意大利 | ITA-2"
-      - "🇮🇹 意大利 | ITA-3"
-      - "🇮🇹 意大利 | ITA-4"
-      - "🇳🇱 荷兰 | NLD"
-      - "🇳🇱 荷兰 | NLD-2"
-      - "🇳🇱 荷兰 | NLD-3"
-      - "🇵🇱 波兰 | POL"
-      - "🇷🇸 塞尔维亚 | SRB"
-      - "🇸🇪 瑞典 | SWE"
-      - "🇸🇪 瑞典 | SWE-2"
-      - "🇺🇸 美国 | USA"
-      - "🇺🇸 美国 | USA-2"
-      - "🇺🇸 美国 | USA-3"
-      - "🇺🇸 美国 | USA-4"
-      - "🇺🇸 美国 | USA-5"
-      - "🇺🇸 美国 | USA-6"
-      - "🇺🇸 美国 | USA-7"
-      - "🇺🇸 美国 | USA-8"
-      - "🇺🇸 美国 | USA-9"
-      - "🇺🇸 美国 | USA-10"
-      - "🇺🇸 美国 | USA-11"
-      - "🇺🇸 美国 | USA-12"
+      - 🇺🇸 美国 59
+      - 🇯🇵 日本 12
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
