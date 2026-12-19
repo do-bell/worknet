@@ -166,6 +166,22 @@ def main():
     print(f"Before TCP test: {len(nodes)} nodes")
     nodes = tcp_filter(nodes)
 
+    # Static nodes: the original subscription can no longer be fetched,
+    # but its nodes still work, so keep the last fetched copy in
+    # static_nodes.txt and always include it.
+    try:
+        with open("static_nodes.txt", encoding="utf-8") as f:
+            static = [line.strip() for line in f if line.strip()]
+    except FileNotFoundError:
+        static = []
+    added = 0
+    for line in static:
+        if line.startswith(PROTOCOLS) and line not in nodes:
+            nodes.append(line)
+            added += 1
+    if static:
+        print(f"Static nodes: +{added} (of {len(static)} in file)")
+
     if not nodes:
         # Never overwrite a working subscription with an empty one:
         # a dead source must not wipe out the last good node list.
