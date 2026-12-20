@@ -7,42 +7,18 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: GB - zhuhai.uk
-    type: ss
-    server: 185.122.130.9
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: ES - zhuhai.uk
-    type: vmess
-    server: 151.247.78.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
   - name: CA - zhuhai.uk
     type: vmess
-    server: 178.93.212.98
+    server: 178.93.212.188
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: CA - zhuhai.uk 02
-    type: vmess
-    server: 178.93.212.107
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: CA - zhuhai.uk 03
+  - name: BE - zhuhai.uk
     type: vless
-    server: 178.93.212.142
+    server: 188.191.111.27
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
@@ -52,9 +28,114 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
+  - name: CA - zhuhai.uk 02
+    type: vless
+    server: 178.93.212.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: US - zhuhai.uk
+    type: vmess
+    server: 62.169.132.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: CH - zhuhai.uk
+    type: vless
+    server: 82.153.233.61
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: CA - zhuhai.uk 03
+    type: vmess
+    server: 178.93.212.143
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: CA - zhuhai.uk 04
+    type: vmess
+    server: 178.93.212.96
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: US - zhuhai.uk 02
+    type: vless
+    server: 173.232.182.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: CH - zhuhai.uk 02
+    type: vmess
+    server: 82.153.233.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: IT - zhuhai.uk
+    type: vmess
+    server: 202.50.253.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: ES - zhuhai.uk
+    type: vless
+    server: 93.177.115.43
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
   - name: US - zhuhai.uk 03
     type: vless
-    server: 173.232.182.178
+    server: 76.9.109.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: CA - zhuhai.uk 05
+    type: vless
+    server: 178.93.212.160
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
@@ -64,59 +145,54 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-  - name: ES - zhuhai.uk 02
-    type: ss
-    server: 93.177.115.99
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: DE - zhuhai.uk 04
-    type: ss
-    server: 64.204.147.108
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: CA - zhuhai.uk 04
+  - name: CA - zhuhai.uk 06
     type: vmess
-    server: 178.93.212.134
+    server: 178.93.212.78
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: NL - zhuhai.uk 02
+    type: vless
+    server: 212.2.39.52
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    tls: true
+    servername: 8d3887t.nl25.h1clayd.shop
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+  - name: DE - zhuhai.uk
+    type: vmess
+    server: 82.153.62.144
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: JP - zhuhai.uk
-    type: vless
-    server: 172.105.197.24
-    port: 443
-    uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-      short-id: 772bef67
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: DE - zhuhai.uk 05
-    type: ss
-    server: 64.204.147.180
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: ES - zhuhai.uk 03
-    type: ss
-    server: 93.177.115.72
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: IT - zhuhai.uk
+  - name: DE - zhuhai.uk 02
     type: vmess
-    server: 202.50.253.123
+    server: 64.204.147.177
     port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: DE - zhuhai.uk 03
+    type: ss
+    server: 82.153.62.163
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: CA - zhuhai.uk 07
+    type: vmess
+    server: 178.93.212.224
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -134,7 +210,7 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-  - name: US - zhuhai.uk 02
+  - name: US - zhuhai.uk 02-2
     type: vless
     server: 173.232.182.115
     port: 52014
@@ -146,7 +222,7 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-  - name: DE - zhuhai.uk 05-2
+  - name: DE - zhuhai.uk 05
     type: vless
     server: 82.153.62.79
     port: 52014
@@ -539,22 +615,28 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - GB - zhuhai.uk
-      - ES - zhuhai.uk
       - CA - zhuhai.uk
+      - BE - zhuhai.uk
       - CA - zhuhai.uk 02
+      - US - zhuhai.uk
+      - CH - zhuhai.uk
       - CA - zhuhai.uk 03
-      - US - zhuhai.uk 03
-      - ES - zhuhai.uk 02
-      - DE - zhuhai.uk 04
       - CA - zhuhai.uk 04
-      - JP - zhuhai.uk
-      - DE - zhuhai.uk 05
-      - ES - zhuhai.uk 03
-      - IT - zhuhai.uk
-      - US - zhuhai.uk 01
       - US - zhuhai.uk 02
-      - DE - zhuhai.uk 05-2
+      - CH - zhuhai.uk 02
+      - IT - zhuhai.uk
+      - ES - zhuhai.uk
+      - US - zhuhai.uk 03
+      - CA - zhuhai.uk 05
+      - CA - zhuhai.uk 06
+      - NL - zhuhai.uk 02
+      - DE - zhuhai.uk
+      - DE - zhuhai.uk 02
+      - DE - zhuhai.uk 03
+      - CA - zhuhai.uk 07
+      - US - zhuhai.uk 01
+      - US - zhuhai.uk 02-2
+      - DE - zhuhai.uk 05
       - BE - zhuhai.uk 01
       - CH - zhuhai.uk 01
       - "@ffqidfx 🇫🇷法国 01"
@@ -585,22 +667,28 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - GB - zhuhai.uk
-      - ES - zhuhai.uk
       - CA - zhuhai.uk
+      - BE - zhuhai.uk
       - CA - zhuhai.uk 02
+      - US - zhuhai.uk
+      - CH - zhuhai.uk
       - CA - zhuhai.uk 03
-      - US - zhuhai.uk 03
-      - ES - zhuhai.uk 02
-      - DE - zhuhai.uk 04
       - CA - zhuhai.uk 04
-      - JP - zhuhai.uk
-      - DE - zhuhai.uk 05
-      - ES - zhuhai.uk 03
-      - IT - zhuhai.uk
-      - US - zhuhai.uk 01
       - US - zhuhai.uk 02
-      - DE - zhuhai.uk 05-2
+      - CH - zhuhai.uk 02
+      - IT - zhuhai.uk
+      - ES - zhuhai.uk
+      - US - zhuhai.uk 03
+      - CA - zhuhai.uk 05
+      - CA - zhuhai.uk 06
+      - NL - zhuhai.uk 02
+      - DE - zhuhai.uk
+      - DE - zhuhai.uk 02
+      - DE - zhuhai.uk 03
+      - CA - zhuhai.uk 07
+      - US - zhuhai.uk 01
+      - US - zhuhai.uk 02-2
+      - DE - zhuhai.uk 05
       - BE - zhuhai.uk 01
       - CH - zhuhai.uk 01
       - "@ffqidfx 🇫🇷法国 01"
