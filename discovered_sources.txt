@@ -1,2 +1,1 @@
-https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt
-https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml
