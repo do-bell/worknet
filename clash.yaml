@@ -7,6 +7,39 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
+  - name: LV - zhuhai.uk
+    type: vless
+    server: 195.123.213.218
+    port: 443
+    uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.cloudflare.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
+      short-id: 3893b2c91ed5b2e3
+  - name: US - zhuhai.uk 04
+    type: vmess
+    server: 185.215.132.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: DE - zhuhai.uk 01
+    type: vless
+    server: 170.62.194.103
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    flow: xtls-rprx-vision
+    tls: true
+    servername: anytype.io
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
   - name: "@ffqidfx 🇫🇷法国 01"
     type: vless
     server: 213.152.180.55
@@ -364,6 +397,9 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
+      - LV - zhuhai.uk
+      - US - zhuhai.uk 04
+      - DE - zhuhai.uk 01
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
@@ -392,6 +428,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
+      - LV - zhuhai.uk
+      - US - zhuhai.uk 04
+      - DE - zhuhai.uk 01
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
