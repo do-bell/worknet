@@ -7,22 +7,60 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: LV - zhuhai.uk
+  - name: NL - zhuhai.uk
     type: vless
-    server: 195.123.213.218
+    server: 212.2.39.52
     port: 443
-    uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    tls: true
+    servername: 8d3887t.nl25.h1clayd.shop
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+  - name: DE - zhuhai.uk 02
+    type: vless
+    server: 170.62.194.102
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
     flow: xtls-rprx-vision
     tls: true
-    servername: www.cloudflare.com
+    servername: anytype.io
     client-fingerprint: firefox
     reality-opts:
-      public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
-      short-id: 3893b2c91ed5b2e3
-  - name: US - zhuhai.uk 04
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: JP - zhuhai.uk 02
+    type: vless
+    server: 139.162.91.182
+    port: 443
+    uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+    tls: true
+    servername: itunes.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+      short-id: db1a5f5e
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itunes.apple.com
+  - name: DE - zhuhai.uk 03
+    type: vless
+    server: 31.58.191.140
+    port: 8443
+    uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+    tls: true
+    servername: aws.amazon.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+      short-id: 75add29ad308a69f
+  - name: IT - zhuhai.uk
     type: vmess
-    server: 185.215.132.8
-    port: 1270
+    server: 202.50.253.69
+    port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -397,8 +435,11 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - LV - zhuhai.uk
-      - US - zhuhai.uk 04
+      - NL - zhuhai.uk
+      - DE - zhuhai.uk 02
+      - JP - zhuhai.uk 02
+      - DE - zhuhai.uk 03
+      - IT - zhuhai.uk
       - DE - zhuhai.uk 01
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
@@ -428,8 +469,11 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - LV - zhuhai.uk
-      - US - zhuhai.uk 04
+      - NL - zhuhai.uk
+      - DE - zhuhai.uk 02
+      - JP - zhuhai.uk 02
+      - DE - zhuhai.uk 03
+      - IT - zhuhai.uk
       - DE - zhuhai.uk 01
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
