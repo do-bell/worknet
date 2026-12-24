@@ -7,77 +7,45 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: NL - zhuhai.uk
+  - name: US - zhuhai.uk
     type: vless
-    server: 212.2.39.52
+    server: 104.18.94.238
     port: 443
-    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
-    servername: 8d3887t.nl25.h1clayd.shop
+    servername: xx.jimobenpao.com
     client-fingerprint: chrome
-    reality-opts:
-      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-      short-id: 3c32e1d148f1b29c
-  - name: DE - zhuhai.uk 02
-    type: vless
-    server: 170.62.194.102
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    flow: xtls-rprx-vision
-    tls: true
-    servername: anytype.io
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: JP - zhuhai.uk 02
-    type: vless
-    server: 139.162.91.182
-    port: 443
-    uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-      short-id: db1a5f5e
     network: ws
     ws-opts:
-      path: /ws
+      path: /
       headers:
-        Host: itunes.apple.com
-  - name: DE - zhuhai.uk 03
+        Host: xx.jimobenpao.com
+  - name: US - zhuhai.uk 06
     type: vless
-    server: 31.58.191.140
-    port: 8443
-    uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
-      short-id: 75add29ad308a69f
-  - name: IT - zhuhai.uk
-    type: vmess
-    server: 202.50.253.69
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: DE - zhuhai.uk 01
-    type: vless
-    server: 170.62.194.103
+    server: 104.17.139.169
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    flow: xtls-rprx-vision
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
-    servername: anytype.io
+    servername: xx.jimobenpao.com
     client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: US - zhuhai.uk 07
+    type: vless
+    server: 104.19.151.219
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
   - name: "@ffqidfx 🇫🇷法国 01"
     type: vless
     server: 213.152.180.55
@@ -435,12 +403,9 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - NL - zhuhai.uk
-      - DE - zhuhai.uk 02
-      - JP - zhuhai.uk 02
-      - DE - zhuhai.uk 03
-      - IT - zhuhai.uk
-      - DE - zhuhai.uk 01
+      - US - zhuhai.uk
+      - US - zhuhai.uk 06
+      - US - zhuhai.uk 07
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
@@ -469,12 +434,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - NL - zhuhai.uk
-      - DE - zhuhai.uk 02
-      - JP - zhuhai.uk 02
-      - DE - zhuhai.uk 03
-      - IT - zhuhai.uk
-      - DE - zhuhai.uk 01
+      - US - zhuhai.uk
+      - US - zhuhai.uk 06
+      - US - zhuhai.uk 07
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
