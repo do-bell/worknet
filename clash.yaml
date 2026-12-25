@@ -7,167 +7,176 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: JP - zhuhai.uk
+  - name: US-VLESS-1ms-001
     type: vless
-    server: 172.105.197.24
-    port: 443
-    uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-      short-id: 772bef67
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: JP - zhuhai.uk 03
-    type: vless
-    server: 139.162.91.182
-    port: 443
-    uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-      short-id: db1a5f5e
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: HK - zhuhai.uk
-    type: vless
-    server: spacex.com
-    port: 443
-    uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-    tls: true
-    servername: wallweb6.pages.dev
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: wallweb6.pages.dev
-  - name: GB - zhuhai.uk
-    type: vless
-    server: 194.147.173.117
-    port: 443
-    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-    tls: true
-    servername: uk1.connectsuite.org
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cdn-cgi/ws
-      headers:
-        Host: uk1.connectsuite.org
-  - name: US - zhuhai.uk 35
-    type: vless
-    server: 45.43.206.79
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: random
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: US - zhuhai.uk 32
-    type: vless
-    server: 108.181.14.35
-    port: 443
-    uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-    tls: true
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
-      short-id: f31e089fd01a4285
-  - name: US - zhuhai.uk 34
-    type: vless
-    server: 188.208.49.7
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: US - zhuhai.uk 33
-    type: vless
-    server: 140.174.60.5
-    port: 443
-    uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
-    tls: true
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI
-      short-id: 203a26ad1f416a64
-  - name: JP - zhuhai.uk 01
-    type: vless
-    server: time.is
+    server: 104.18.99.69
     port: 443
     uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
     servername: xx.jimobenpao.com
     client-fingerprint: chrome
+    alpn: [http/1.1]
     network: ws
     ws-opts:
       path: /
       headers:
         Host: xx.jimobenpao.com
-  - name: DE - zhuhai.uk 03
+  - name: US-VLESS-4ms-002
     type: vless
-    server: de-tube-02.wl-hub.stre4m.net
-    port: 443
-    uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+    server: 141.193.213.20
+    port: 2096
+    uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+    tls: true
+    servername: specialforces.asia
+    client-fingerprint: chrome
+    alpn: [h2]
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: specialforces.asia
+  - name: GB-VLESS-8ms-003
+    type: vless
+    server: 172.99.190.54
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
     tls: true
-    servername: mother-earth.fyi
+    servername: cloudflare.com
     client-fingerprint: chrome
     reality-opts:
-      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-      short-id: ""
-  - name: LT - zhuhai.uk 01
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: NL-VLESS-11ms-004
     type: vless
-    server: 84.32.215.27
-    port: 443
-    uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+    server: 95.155.131.142
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
     tls: true
-    servername: lt.bvps.cloud
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: NL-VLESS-12ms-005
+    type: vless
+    server: 95.155.131.106
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 4Nika-2e68fa7bcc
+    type: vmess
+    server: 147.90.31.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: NL-VLESS-13ms-007
+    type: vless
+    server: 147.90.31.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: NL-VLESS-15ms-008
+    type: vless
+    server: 195.206.235.200
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    servername: 15b171g.nl7.h1clayd.click
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+      short-id: 50a749f0eccb628c
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 5b79e8a94241
+  - name: 4Jadi-39b69373b6
+    type: vmess
+    server: 188.191.111.28
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: NL-VLESS-15ms-010
+    type: vless
+    server: 195.206.235.110
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    servername: fc82dfx.nl8.h1clayd.click
     client-fingerprint: firefox
     reality-opts:
-      public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
-      short-id: 8cb4b6e9719e
-  - name: DE - zhuhai.uk 02
-    type: ss
-    server: 3.127.220.86
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D"
-  - name: TH - zhuhai.uk 12
+      public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+      short-id: 7b2b1a14a6e0630d
+  - name: BE-VLESS-17ms-011
     type: vless
-    server: 119.59.98.52
-    port: 443
-    uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+    server: 82.152.192.109
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
     tls: true
-    servername: www.cloudflare.com
+    servername: cloudflare.com
     client-fingerprint: chrome
     reality-opts:
-      public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-      short-id: a6d88500078b6e0e
-  - name: US - zhuhai.uk 36
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 4Kian-38cf53aed6
+    type: vmess
+    server: 158.173.197.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: "🇩🇪DE_2|1.2MB/s"
+    type: vmess
+    server: 82.153.62.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Jadi-2144bbc360
+    type: vmess
+    server: 151.242.31.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4FreeIran-b869ad7819
+    type: vmess
+    server: 82.153.62.98
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: GB-VLESS-19ms-016
     type: vless
-    server: 216.106.176.112
+    server: 82.153.62.134
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     flow: xtls-rprx-vision
@@ -177,6 +186,164 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
+  - name: 4FreeIran-a1de5d8899
+    type: vmess
+    server: 64.204.147.125
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Jadi-1396343706
+    type: vmess
+    server: 64.204.147.222
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4FreeIran-9aebf04c9e
+    type: vmess
+    server: 151.242.31.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: "US 🇺🇸 | @Raydikalx | BC471C"
+    type: vmess
+    server: 212.135.82.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: DE-VLESS-25ms-021
+    type: vless
+    server: 78.47.57.251
+    port: 443
+    uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.asus.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+      short-id: a7eaa85e1caf87f3
+  - name: 4Nika-68b05c13fe
+    type: vmess
+    server: 178.83.209.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: DE-VLESS-26ms-023
+    type: vless
+    server: 64.188.91.137
+    port: 36443
+    uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
+    tls: true
+    servername: plpl4354.skiki.pro
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
+      short-id: e0209def94ae5fa0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: pl11grpc1212aa410b
+  - name: 4FreeIran-deded734c8
+    type: vmess
+    server: 202.50.253.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4FreeIran-f5623adc1e
+    type: vmess
+    server: 31.77.117.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: ShadowsocksM14
+    type: vmess
+    server: 178.83.114.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: SG-VLESS-159ms-027
+    type: vless
+    server: 178.83.114.115
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: SG-TROJAN-160ms-028
+    type: trojan
+    server: 45.135.228.80
+    port: 443
+    password: UX82473651
+  - name: 4Kian-491cb888d9
+    type: vmess
+    server: 178.83.114.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: none
+    tls: true
+    servername: xmfhlpy.com
+  - name: SG-VLESS-161ms-030
+    type: vless
+    server: 178.83.114.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: ShadowsocksM11
+    type: vmess
+    server: 158.173.142.208
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: SG-VLESS-244ms-032
+    type: vless
+    server: 163.128.98.245
+    port: 443
+    uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.apple.com
+    client-fingerprint: safari
+    alpn: ["networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-"]
+    reality-opts:
+      public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+      short-id: f85930b7b7fd1b57
   - name: "@ffqidfx 🇫🇷法国 01"
     type: vless
     server: 213.152.180.55
@@ -534,20 +701,38 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - JP - zhuhai.uk
-      - JP - zhuhai.uk 03
-      - HK - zhuhai.uk
-      - GB - zhuhai.uk
-      - US - zhuhai.uk 35
-      - US - zhuhai.uk 32
-      - US - zhuhai.uk 34
-      - US - zhuhai.uk 33
-      - JP - zhuhai.uk 01
-      - DE - zhuhai.uk 03
-      - LT - zhuhai.uk 01
-      - DE - zhuhai.uk 02
-      - TH - zhuhai.uk 12
-      - US - zhuhai.uk 36
+      - US-VLESS-1ms-001
+      - US-VLESS-4ms-002
+      - GB-VLESS-8ms-003
+      - NL-VLESS-11ms-004
+      - NL-VLESS-12ms-005
+      - 4Nika-2e68fa7bcc
+      - NL-VLESS-13ms-007
+      - NL-VLESS-15ms-008
+      - 4Jadi-39b69373b6
+      - NL-VLESS-15ms-010
+      - BE-VLESS-17ms-011
+      - 4Kian-38cf53aed6
+      - "🇩🇪DE_2|1.2MB/s"
+      - 4Jadi-2144bbc360
+      - 4FreeIran-b869ad7819
+      - GB-VLESS-19ms-016
+      - 4FreeIran-a1de5d8899
+      - 4Jadi-1396343706
+      - 4FreeIran-9aebf04c9e
+      - "US 🇺🇸 | @Raydikalx | BC471C"
+      - DE-VLESS-25ms-021
+      - 4Nika-68b05c13fe
+      - DE-VLESS-26ms-023
+      - 4FreeIran-deded734c8
+      - 4FreeIran-f5623adc1e
+      - ShadowsocksM14
+      - SG-VLESS-159ms-027
+      - SG-TROJAN-160ms-028
+      - 4Kian-491cb888d9
+      - SG-VLESS-161ms-030
+      - ShadowsocksM11
+      - SG-VLESS-244ms-032
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
@@ -576,20 +761,38 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - JP - zhuhai.uk
-      - JP - zhuhai.uk 03
-      - HK - zhuhai.uk
-      - GB - zhuhai.uk
-      - US - zhuhai.uk 35
-      - US - zhuhai.uk 32
-      - US - zhuhai.uk 34
-      - US - zhuhai.uk 33
-      - JP - zhuhai.uk 01
-      - DE - zhuhai.uk 03
-      - LT - zhuhai.uk 01
-      - DE - zhuhai.uk 02
-      - TH - zhuhai.uk 12
-      - US - zhuhai.uk 36
+      - US-VLESS-1ms-001
+      - US-VLESS-4ms-002
+      - GB-VLESS-8ms-003
+      - NL-VLESS-11ms-004
+      - NL-VLESS-12ms-005
+      - 4Nika-2e68fa7bcc
+      - NL-VLESS-13ms-007
+      - NL-VLESS-15ms-008
+      - 4Jadi-39b69373b6
+      - NL-VLESS-15ms-010
+      - BE-VLESS-17ms-011
+      - 4Kian-38cf53aed6
+      - "🇩🇪DE_2|1.2MB/s"
+      - 4Jadi-2144bbc360
+      - 4FreeIran-b869ad7819
+      - GB-VLESS-19ms-016
+      - 4FreeIran-a1de5d8899
+      - 4Jadi-1396343706
+      - 4FreeIran-9aebf04c9e
+      - "US 🇺🇸 | @Raydikalx | BC471C"
+      - DE-VLESS-25ms-021
+      - 4Nika-68b05c13fe
+      - DE-VLESS-26ms-023
+      - 4FreeIran-deded734c8
+      - 4FreeIran-f5623adc1e
+      - ShadowsocksM14
+      - SG-VLESS-159ms-027
+      - SG-TROJAN-160ms-028
+      - 4Kian-491cb888d9
+      - SG-VLESS-161ms-030
+      - ShadowsocksM11
+      - SG-VLESS-244ms-032
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
