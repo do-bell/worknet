@@ -7,9 +7,113 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: US - zhuhai.uk
+  - name: JP - zhuhai.uk
     type: vless
-    server: 104.18.94.238
+    server: 172.105.197.24
+    port: 443
+    uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+    tls: true
+    servername: itunes.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+      short-id: 772bef67
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itunes.apple.com
+  - name: JP - zhuhai.uk 03
+    type: vless
+    server: 139.162.91.182
+    port: 443
+    uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+    tls: true
+    servername: itunes.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+      short-id: db1a5f5e
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itunes.apple.com
+  - name: HK - zhuhai.uk
+    type: vless
+    server: spacex.com
+    port: 443
+    uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+    tls: true
+    servername: wallweb6.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: wallweb6.pages.dev
+  - name: GB - zhuhai.uk
+    type: vless
+    server: 194.147.173.117
+    port: 443
+    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+    tls: true
+    servername: uk1.connectsuite.org
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /cdn-cgi/ws
+      headers:
+        Host: uk1.connectsuite.org
+  - name: US - zhuhai.uk 35
+    type: vless
+    server: 45.43.206.79
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: US - zhuhai.uk 32
+    type: vless
+    server: 108.181.14.35
+    port: 443
+    uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+    tls: true
+    servername: www.cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
+      short-id: f31e089fd01a4285
+  - name: US - zhuhai.uk 34
+    type: vless
+    server: 188.208.49.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: US - zhuhai.uk 33
+    type: vless
+    server: 140.174.60.5
+    port: 443
+    uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
+    tls: true
+    servername: www.cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI
+      short-id: 203a26ad1f416a64
+  - name: JP - zhuhai.uk 01
+    type: vless
+    server: time.is
     port: 443
     uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
@@ -20,32 +124,59 @@ proxies:
       path: /
       headers:
         Host: xx.jimobenpao.com
-  - name: US - zhuhai.uk 06
+  - name: DE - zhuhai.uk 03
     type: vless
-    server: 104.17.139.169
+    server: de-tube-02.wl-hub.stre4m.net
     port: 443
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+    flow: xtls-rprx-vision
     tls: true
-    servername: xx.jimobenpao.com
+    servername: mother-earth.fyi
     client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: xx.jimobenpao.com
-  - name: US - zhuhai.uk 07
+    reality-opts:
+      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      short-id: ""
+  - name: LT - zhuhai.uk 01
     type: vless
-    server: 104.19.151.219
+    server: 84.32.215.27
     port: 443
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+    flow: xtls-rprx-vision
     tls: true
-    servername: xx.jimobenpao.com
+    servername: lt.bvps.cloud
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
+      short-id: 8cb4b6e9719e
+  - name: DE - zhuhai.uk 02
+    type: ss
+    server: 3.127.220.86
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D"
+  - name: TH - zhuhai.uk 12
+    type: vless
+    server: 119.59.98.52
+    port: 443
+    uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+    tls: true
+    servername: www.cloudflare.com
     client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: xx.jimobenpao.com
+    reality-opts:
+      public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+      short-id: a6d88500078b6e0e
+  - name: US - zhuhai.uk 36
+    type: vless
+    server: 216.106.176.112
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
   - name: "@ffqidfx 🇫🇷法国 01"
     type: vless
     server: 213.152.180.55
@@ -403,9 +534,20 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - US - zhuhai.uk
-      - US - zhuhai.uk 06
-      - US - zhuhai.uk 07
+      - JP - zhuhai.uk
+      - JP - zhuhai.uk 03
+      - HK - zhuhai.uk
+      - GB - zhuhai.uk
+      - US - zhuhai.uk 35
+      - US - zhuhai.uk 32
+      - US - zhuhai.uk 34
+      - US - zhuhai.uk 33
+      - JP - zhuhai.uk 01
+      - DE - zhuhai.uk 03
+      - LT - zhuhai.uk 01
+      - DE - zhuhai.uk 02
+      - TH - zhuhai.uk 12
+      - US - zhuhai.uk 36
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
@@ -434,9 +576,20 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - US - zhuhai.uk
-      - US - zhuhai.uk 06
-      - US - zhuhai.uk 07
+      - JP - zhuhai.uk
+      - JP - zhuhai.uk 03
+      - HK - zhuhai.uk
+      - GB - zhuhai.uk
+      - US - zhuhai.uk 35
+      - US - zhuhai.uk 32
+      - US - zhuhai.uk 34
+      - US - zhuhai.uk 33
+      - JP - zhuhai.uk 01
+      - DE - zhuhai.uk 03
+      - LT - zhuhai.uk 01
+      - DE - zhuhai.uk 02
+      - TH - zhuhai.uk 12
+      - US - zhuhai.uk 36
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
