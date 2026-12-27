@@ -2,4 +2,3 @@ https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt
-https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml
