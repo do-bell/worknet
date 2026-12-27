@@ -7,6 +7,390 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
+  - name: US-TROJAN-1ms-001
+    type: trojan
+    server: 104.21.13.111
+    port: 443
+    password: SvCfTrojanbcdd0a945ddc
+    network: ws
+    ws-opts:
+      path: /trojan-cf
+      headers:
+        Host: proxy.csctvawtfagent.com
+  - name: CA-VLESS-1ms-002
+    type: vless
+    server: 188.114.98.0
+    port: 443
+    uuid: bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8
+    tls: true
+    servername: proxy.csctvawtfagent.com
+    client-fingerprint: chrome
+    alpn: [h2]
+  - name: US-VLESS-1ms-003
+    type: vless
+    server: 172.66.214.132
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    alpn: [http/1.1]
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: US-VLESS-1ms-004
+    type: vless
+    server: 104.20.6.134
+    port: 443
+    uuid: b538377e-c372-414d-bd02-becfed21852f
+    tls: true
+    servername: shazam.wbciran.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /usiHjIz
+      headers:
+        Host: shazam.wbciran.com
+  - name: GB-VLESS-7ms-005
+    type: vless
+    server: 38.114.120.168
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 4FreeIran-121dbc56e5
+    type: vmess
+    server: 178.93.91.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Jadi-bb0a288700
+    type: vmess
+    server: 147.90.31.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Kian-2a78a1ec5f
+    type: vmess
+    server: 95.155.131.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: "YFZ 816 @Outline_Vpn"
+    type: vmess
+    server: 95.155.131.114
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Sarina-b559658a98
+    type: vmess
+    server: 82.152.192.79
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Kian-bc63a7bad1
+    type: vmess
+    server: 82.152.192.118
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Mohsen-d1ac39d784
+    type: vmess
+    server: 82.152.192.209
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: BE-VLESS-15ms-013
+    type: vless
+    server: 82.152.192.109
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: NL-VLESS-15ms-014
+    type: vless
+    server: 48.103.230.79
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - name: 4Nika-10a7c5b95e
+    type: vmess
+    server: 87.86.208.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Sarina-2841cfe6a6
+    type: vmess
+    server: 158.173.198.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: DE-VLESS-18ms-017
+    type: vless
+    server: 104.224.47.158
+    port: 443
+    uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+    flow: xtls-rprx-vision
+    tls: true
+    servername: mother-earth.fyi
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      short-id: ""
+  - name: 4Mohsen-f502d92d1b
+    type: vmess
+    server: 87.82.206.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Jadi-4cd885d377
+    type: vmess
+    server: 87.82.206.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: TM-VLESS-18ms-020
+    type: vless
+    server: 212.60.154.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: 4Mohsen-0ec4119fc8
+    type: vmess
+    server: 64.204.147.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: 4Jadi-75656bef39
+    type: vmess
+    server: 151.242.31.132
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: DE-VLESS-19ms-023
+    type: vless
+    server: 64.204.147.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: "YFZ 826 @Outline_Vpn"
+    type: vmess
+    server: 217.216.243.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Mohsen-1a328f5994
+    type: vmess
+    server: 151.242.31.170
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4FreeIran-5cf291fa37
+    type: vmess
+    server: 64.204.147.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Kian-7565fd701a
+    type: vmess
+    server: 64.204.147.123
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Nika-cdf4bf8dc0
+    type: vmess
+    server: 64.204.147.251
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: 4Kian-c8b5c7f6bd
+    type: vmess
+    server: 82.153.62.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Nika-3eeab91549
+    type: vmess
+    server: 62.41.37.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Nika-68b05c13fe
+    type: vmess
+    server: 178.83.209.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Jadi-7699b04516
+    type: vmess
+    server: 151.247.78.62
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Sarina-12b9280ee0
+    type: vmess
+    server: 91.124.168.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: SG-TROJAN-160ms-034
+    type: trojan
+    server: 45.135.228.80
+    port: 443
+    password: UX82473651
+  - name: 4FreeIran-fe42510aa8
+    type: vmess
+    server: 178.83.114.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: none
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Sarina-e5ab52c61c
+    type: vmess
+    server: 91.124.168.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Mohsen-5460bd1df3
+    type: vmess
+    server: 91.124.168.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Sarina-1195d92aac
+    type: vmess
+    server: 149.88.106.68
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Jadi-8af37e2d9a
+    type: vmess
+    server: 178.83.114.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: 4Mohsen-5a9552dd95
+    type: vmess
+    server: 178.83.114.89
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
   - name: "@ffqidfx 🇫🇷法国 01"
     type: vless
     server: 213.152.180.55
@@ -364,6 +748,46 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
+      - US-TROJAN-1ms-001
+      - CA-VLESS-1ms-002
+      - US-VLESS-1ms-003
+      - US-VLESS-1ms-004
+      - GB-VLESS-7ms-005
+      - 4FreeIran-121dbc56e5
+      - 4Jadi-bb0a288700
+      - 4Kian-2a78a1ec5f
+      - "YFZ 816 @Outline_Vpn"
+      - 4Sarina-b559658a98
+      - 4Kian-bc63a7bad1
+      - 4Mohsen-d1ac39d784
+      - BE-VLESS-15ms-013
+      - NL-VLESS-15ms-014
+      - 4Nika-10a7c5b95e
+      - 4Sarina-2841cfe6a6
+      - DE-VLESS-18ms-017
+      - 4Mohsen-f502d92d1b
+      - 4Jadi-4cd885d377
+      - TM-VLESS-18ms-020
+      - 4Mohsen-0ec4119fc8
+      - 4Jadi-75656bef39
+      - DE-VLESS-19ms-023
+      - "YFZ 826 @Outline_Vpn"
+      - 4Mohsen-1a328f5994
+      - 4FreeIran-5cf291fa37
+      - 4Kian-7565fd701a
+      - 4Nika-cdf4bf8dc0
+      - 4Kian-c8b5c7f6bd
+      - 4Nika-3eeab91549
+      - 4Nika-68b05c13fe
+      - 4Jadi-7699b04516
+      - 4Sarina-12b9280ee0
+      - SG-TROJAN-160ms-034
+      - 4FreeIran-fe42510aa8
+      - 4Sarina-e5ab52c61c
+      - 4Mohsen-5460bd1df3
+      - 4Sarina-1195d92aac
+      - 4Jadi-8af37e2d9a
+      - 4Mohsen-5a9552dd95
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
@@ -392,6 +816,46 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
+      - US-TROJAN-1ms-001
+      - CA-VLESS-1ms-002
+      - US-VLESS-1ms-003
+      - US-VLESS-1ms-004
+      - GB-VLESS-7ms-005
+      - 4FreeIran-121dbc56e5
+      - 4Jadi-bb0a288700
+      - 4Kian-2a78a1ec5f
+      - "YFZ 816 @Outline_Vpn"
+      - 4Sarina-b559658a98
+      - 4Kian-bc63a7bad1
+      - 4Mohsen-d1ac39d784
+      - BE-VLESS-15ms-013
+      - NL-VLESS-15ms-014
+      - 4Nika-10a7c5b95e
+      - 4Sarina-2841cfe6a6
+      - DE-VLESS-18ms-017
+      - 4Mohsen-f502d92d1b
+      - 4Jadi-4cd885d377
+      - TM-VLESS-18ms-020
+      - 4Mohsen-0ec4119fc8
+      - 4Jadi-75656bef39
+      - DE-VLESS-19ms-023
+      - "YFZ 826 @Outline_Vpn"
+      - 4Mohsen-1a328f5994
+      - 4FreeIran-5cf291fa37
+      - 4Kian-7565fd701a
+      - 4Nika-cdf4bf8dc0
+      - 4Kian-c8b5c7f6bd
+      - 4Nika-3eeab91549
+      - 4Nika-68b05c13fe
+      - 4Jadi-7699b04516
+      - 4Sarina-12b9280ee0
+      - SG-TROJAN-160ms-034
+      - 4FreeIran-fe42510aa8
+      - 4Sarina-e5ab52c61c
+      - 4Mohsen-5460bd1df3
+      - 4Sarina-1195d92aac
+      - 4Jadi-8af37e2d9a
+      - 4Mohsen-5a9552dd95
       - "@ffqidfx 🇫🇷法国 01"
       - "@ffqidfx 🇭🇰香港 03"
       - "@ffqidfx 🇭🇰香港 06"
